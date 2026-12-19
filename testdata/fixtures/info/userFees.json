@@ -94,15 +94,18 @@
       "mm": [
         {
           "add": "-0.00001",
-          "makerFractionCutoff": "0.005"
+          "makerFractionCutoff": "0.005",
+          "trialMinAccountValue": "300000.0"
         },
         {
           "add": "-0.00002",
-          "makerFractionCutoff": "0.015"
+          "makerFractionCutoff": "0.015",
+          "trialMinAccountValue": "300000.0"
         },
         {
           "add": "-0.00003",
-          "makerFractionCutoff": "0.03"
+          "makerFractionCutoff": "0.03",
+          "trialMinAccountValue": "300000.0"
         }
       ],
       "vip": [
@@ -111,52 +114,58 @@
           "cross": "0.0004",
           "ntlCutoff": "5000000.0",
           "spotAdd": "0.0003",
-          "spotCross": "0.0006"
+          "spotCross": "0.0006",
+          "trialMinAccountValue": "1000.0"
         },
         {
           "add": "0.00008",
           "cross": "0.00035",
           "ntlCutoff": "25000000.0",
           "spotAdd": "0.0002",
-          "spotCross": "0.0005"
+          "spotCross": "0.0005",
+          "trialMinAccountValue": "3000.0"
         },
         {
           "add": "0.00004",
           "cross": "0.0003",
           "ntlCutoff": "100000000.0",
           "spotAdd": "0.0001",
-          "spotCross": "0.0004"
+          "spotCross": "0.0004",
+          "trialMinAccountValue": "10000.0"
         },
         {
           "add": "0.0",
           "cross": "0.00028",
           "ntlCutoff": "500000000.0",
           "spotAdd": "0.0",
-          "spotCross": "0.00035"
+          "spotCross": "0.00035",
+          "trialMinAccountValue": "30000.0"
         },
         {
           "add": "0.0",
           "cross": "0.00026",
           "ntlCutoff": "2000000000.0",
           "spotAdd": "0.0",
-          "spotCross": "0.0003"
+          "spotCross": "0.0003",
+          "trialMinAccountValue": "100000.0"
         },
         {
           "add": "0.0",
           "cross": "0.00024",
           "ntlCutoff": "7000000000.0",
           "spotAdd": "0.0",
-          "spotCross": "0.00025"
+          "spotCross": "0.00025",
+          "trialMinAccountValue": "300000.0"
         }
       ]
     }
   },
-  "feeTrialEscrow": "0.0",
   "nextTrialAvailableTimestamp": null,
   "stakingLink": {
     "stakingUser": "0x47a1356eab547754580fbd96bbcfbce9ddcac3d8",
     "type": "tradingUser"
   },
+  "tokenToFeeTrialEscrow": [],
   "trial": null,
   "userAddRate": "0.0001275",
   "userCrossRate": "0.0003825",
