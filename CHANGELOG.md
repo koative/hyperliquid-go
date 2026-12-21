@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/koative/hyperliquid-go/compare/v0.5.0...v0.5.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* decode new perpDexs and userFees fields ([#46](https://github.com/koative/hyperliquid-go/issues/46)) ([4ce15c4](https://github.com/koative/hyperliquid-go/commit/4ce15c40b2dae2051c0afc4b55e78cf2827c5f6a))
+
 ## [0.5.0](https://github.com/koative/hyperliquid-go/compare/v0.4.1...v0.5.0) (2026-10-31)
 
 
