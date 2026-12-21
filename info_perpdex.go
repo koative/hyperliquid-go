@@ -21,6 +21,14 @@ type PerpDex struct {
 	AssetToFundingMultiplier   TupleMap[string, Decimal]               `json:"assetToFundingMultiplier"`
 	AssetToFundingInterestRate TupleMap[string, Decimal]               `json:"assetToFundingInterestRate"`
 	AssetToFundingClamp        TupleMap[string, Decimal]               `json:"assetToFundingClamp"`
+	// AssetToFundingPremiumFormula maps coins to their funding premium
+	// formula. The API does not document its shape yet and returns it empty
+	// for every dex, so values are kept as raw JSON.
+	AssetToFundingPremiumFormula TupleMap[string, json.RawMessage] `json:"assetToFundingPremiumFormula"`
+	// AssetToExternalPerpPxBound maps coins to the bound on their external
+	// perp price. The API does not document its shape yet and returns it
+	// empty for every dex, so values are kept as raw JSON.
+	AssetToExternalPerpPxBound TupleMap[string, json.RawMessage] `json:"assetToExternalPerpPxBound"`
 }
 
 // SubDeployerVariant is a permission delegated by a deployer: an action

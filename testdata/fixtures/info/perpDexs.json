@@ -1,6 +1,7 @@
 [
   null,
   {
+    "assetToExternalPerpPxBound": [],
     "assetToFundingClamp": [],
     "assetToFundingInterestRate": [
       [
@@ -54,6 +55,7 @@
         "0.5"
       ]
     ],
+    "assetToFundingPremiumFormula": [],
     "assetToStreamingOiCap": [
       [
         "xyz:AAOI",
@@ -157,6 +159,7 @@
     ]
   },
   {
+    "assetToExternalPerpPxBound": [],
     "assetToFundingClamp": [],
     "assetToFundingInterestRate": [],
     "assetToFundingMultiplier": [
@@ -193,6 +196,7 @@
         "0.0"
       ]
     ],
+    "assetToFundingPremiumFormula": [],
     "assetToStreamingOiCap": [
       [
         "flx:COIN",
@@ -287,6 +291,7 @@
     ]
   },
   {
+    "assetToExternalPerpPxBound": [],
     "assetToFundingClamp": [],
     "assetToFundingInterestRate": [],
     "assetToFundingMultiplier": [
@@ -323,6 +328,7 @@
         "0.0"
       ]
     ],
+    "assetToFundingPremiumFormula": [],
     "assetToStreamingOiCap": [
       [
         "vntl:ANTHROPIC",
@@ -403,6 +409,7 @@
     ]
   },
   {
+    "assetToExternalPerpPxBound": [],
     "assetToFundingClamp": [],
     "assetToFundingInterestRate": [],
     "assetToFundingMultiplier": [
@@ -419,6 +426,7 @@
         "0.05"
       ]
     ],
+    "assetToFundingPremiumFormula": [],
     "assetToStreamingOiCap": [
       [
         "hyna:ADA",
@@ -469,6 +477,7 @@
     ]
   },
   {
+    "assetToExternalPerpPxBound": [],
     "assetToFundingClamp": [],
     "assetToFundingInterestRate": [
       [
@@ -505,6 +514,7 @@
       ]
     ],
     "assetToFundingMultiplier": [],
+    "assetToFundingPremiumFormula": [],
     "assetToStreamingOiCap": [
       [
         "km:AAPL",
@@ -596,9 +606,11 @@
     ]
   },
   {
+    "assetToExternalPerpPxBound": [],
     "assetToFundingClamp": [],
     "assetToFundingInterestRate": [],
     "assetToFundingMultiplier": [],
+    "assetToFundingPremiumFormula": [],
     "assetToStreamingOiCap": [],
     "deployer": "0x372c7f69d0ecc14f73f89bd8a7dfb41bdf29857c",
     "feeRecipient": null,
@@ -608,6 +620,7 @@
     "subDeployers": []
   },
   {
+    "assetToExternalPerpPxBound": [],
     "assetToFundingClamp": [],
     "assetToFundingInterestRate": [
       [
@@ -649,6 +662,7 @@
         "0.000001"
       ]
     ],
+    "assetToFundingPremiumFormula": [],
     "assetToStreamingOiCap": [
       [
         "cash:AMZN",

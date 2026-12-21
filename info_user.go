@@ -215,8 +215,16 @@ type UserFees struct {
 	// ActiveReferralDiscount is the discount fraction from being referred.
 	ActiveReferralDiscount Decimal `json:"activeReferralDiscount"`
 	// Trial is an undocumented fee trial, usually null.
-	Trial          json.RawMessage `json:"trial"`
-	FeeTrialEscrow Decimal         `json:"feeTrialEscrow"`
+	Trial json.RawMessage `json:"trial"`
+	// FeeTrialEscrow is the escrow held for a fee trial.
+	//
+	// Deprecated: the API no longer returns feeTrialEscrow; see
+	// TokenToFeeTrialEscrow.
+	FeeTrialEscrow Decimal `json:"feeTrialEscrow"`
+	// TokenToFeeTrialEscrow is the escrow held for fee trials, by token. The
+	// API does not document its shape yet and usually returns it empty, so it
+	// is kept as raw JSON.
+	TokenToFeeTrialEscrow json.RawMessage `json:"tokenToFeeTrialEscrow"`
 	// NextTrialAvailableTimestamp is in milliseconds since the Unix epoch,
 	// or nil.
 	NextTrialAvailableTimestamp *int64          `json:"nextTrialAvailableTimestamp"`
@@ -258,6 +266,8 @@ type VIPFeeTier struct {
 	Add       Decimal `json:"add"`
 	SpotCross Decimal `json:"spotCross"`
 	SpotAdd   Decimal `json:"spotAdd"`
+	// TrialMinAccountValue is the account value needed to try this tier.
+	TrialMinAccountValue Decimal `json:"trialMinAccountValue"`
 }
 
 // MMFeeTier is a maker rebate tier reached by share of maker volume.
@@ -265,6 +275,8 @@ type MMFeeTier struct {
 	MakerFractionCutoff Decimal `json:"makerFractionCutoff"`
 	// Add is the maker rate; negative is a rebate.
 	Add Decimal `json:"add"`
+	// TrialMinAccountValue is the account value needed to try this tier.
+	TrialMinAccountValue Decimal `json:"trialMinAccountValue"`
 }
 
 // StakingDiscount is a fee discount for staking a share of the HYPE supply.
