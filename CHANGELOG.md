@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/koative/hyperliquid-go/compare/v0.5.1...v0.5.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* decode the new userFees lastFinishedTrial field ([#51](https://github.com/koative/hyperliquid-go/issues/51)) ([6dce7b5](https://github.com/koative/hyperliquid-go/commit/6dce7b534d5a967e98d10a0c869464952f1ae093)), refs [#50](https://github.com/koative/hyperliquid-go/issues/50)
+
 ## [0.5.1](https://github.com/koative/hyperliquid-go/compare/v0.5.0...v0.5.1) (2026-12-21)
 
 
