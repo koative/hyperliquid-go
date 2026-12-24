@@ -160,6 +160,7 @@
       ]
     }
   },
+  "lastFinishedTrial": null,
   "nextTrialAvailableTimestamp": null,
   "stakingLink": {
     "stakingUser": "0x47a1356eab547754580fbd96bbcfbce9ddcac3d8",
