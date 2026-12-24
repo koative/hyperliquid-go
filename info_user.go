@@ -225,6 +225,9 @@ type UserFees struct {
 	// API does not document its shape yet and usually returns it empty, so it
 	// is kept as raw JSON.
 	TokenToFeeTrialEscrow json.RawMessage `json:"tokenToFeeTrialEscrow"`
+	// LastFinishedTrial is the last fee trial that ended, usually null. The API
+	// does not document its shape yet, so it is kept as raw JSON.
+	LastFinishedTrial json.RawMessage `json:"lastFinishedTrial"`
 	// NextTrialAvailableTimestamp is in milliseconds since the Unix epoch,
 	// or nil.
 	NextTrialAvailableTimestamp *int64          `json:"nextTrialAvailableTimestamp"`
